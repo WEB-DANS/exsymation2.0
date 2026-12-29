@@ -96,7 +96,7 @@ jobs:
                COMPOSE_BAKE=false DOCKER_BUILDKIT=0 docker compose up -d --no-build --wait --wait-timeout 180
                docker compose restart nginx
                sleep 3
-               docker compose exec -T nginx wget -q -O /dev/null http://127.0.0.1/login
+               docker compose exec -T nginx curl -fsS -o /dev/null --resolve exsymation.me:443:127.0.0.1 https://exsymation.me/login
                docker compose ps -a
                echo "DEPLOY_OK"'
 
