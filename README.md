@@ -2,6 +2,14 @@
 
 Examination management system for the CSE Department, Jahangirnagar University. Manages teachers, courses, batches, exam committees, invigilation duties, and examiner assignments for three roles: **Teacher**, **Department Chairman**, and **Admin**.
 
+## Live Site & Login
+
+URL: https://exsymation.me/login
+
+**Exam Committee Chairman**
+- Email: `mostafizur@gmail.com`
+- Password: `choyon1234`
+
 ## Stack & Layout
 
 - `server/` — Express 5 REST API, Mongoose 9 / MongoDB, Zod validation, Winston logging
